@@ -1,0 +1,229 @@
+/* ==============================
+   Company Website Styles
+   By: Your Name
+   ============================== */
+
+/* ===== 1. UNIVERSAL ===== */
+
+*{
+    box-sizing: border-box; 
+}
+/* ===== 2. TYPE SELECTORS ===== */
+/* tags like body, section, h1, p (Parts 2 and 5) */
+p{
+color: #394B3D; 
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+h1, h2, h3, h4 {
+    font-family: Georgia, serif; /* Soft, welcoming heading font */
+    font-weight: bold;
+}
+h1{
+color: #394B3D;
+font-size: 48px;
+text-align: center;
+margin-top: 30px;
+font-family: Georgia, serif; 
+    font-weight: bold;
+}
+h2{
+color: #3f560f; 
+font-size: 32px;
+ text-align: center;
+ font-family: Georgia, serif; 
+    font-weight: bold;
+}
+h3{
+color:#394B3D; 
+    font-size: 28px;
+    border-bottom: 3px solid#A7B29A; 
+    padding-bottom: 10px;
+    margin-top: 40px;
+    font-family: Georgia, serif; 
+    font-weight: bold;
+}
+h4{
+color:  #394B3D;
+font-size: 20px;
+font-family: Georgia, serif; 
+font-weight: bold;
+}
+ul{
+list-style-type: disc;
+    margin: 20px 0;
+    padding-left: 40px;
+    color: #394B3D;
+}
+li{
+ margin: 10px 0;
+    line-height: 1.8;
+    color: #394B3D;
+}
+ol{
+    list-style-type: decimal;
+    margin: 20px 0;
+    padding-left: 40px;
+    color: #394B3D;
+}
+ul li::marker {
+    color: #A7B29A; 
+}
+ol li::marker {
+    color: #C9A982; 
+    font-weight: bold;
+}
+img{
+display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 4px solid #A7B29A;
+}
+table{
+     width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background-color: #FFFFFF; 
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+thead{
+ background-color: #A7B29A; 
+    color: #F7F3EA; 
+    font-family: Georgia, serif;
+    font-weight: bold;
+    font-size: 18px;
+}
+tbody{
+ background-color: #F7F3EA; 
+    color: #394B3D;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+form{
+background-color: #FFFFFF; 
+    color: #394B3D; 
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    border: 2px solid #A7B29A; 
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 30px auto;
+}
+section{
+     max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #FFFFFF; 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+.nth-child(odd) {
+    background-color: #F7F3EA;
+}
+.nth-child(even) {
+    background-color: #FFFFFF;
+}
+section h3{
+    border-left: 5px solid #EBC3BD; 
+    padding-left: 15px;
+}
+footer{
+    background-color: #394B3D; 
+    color: #F7F3EA; 
+    padding: 40px 20px;
+    text-align: center;
+}
+footer h2{
+    color: #A7B29A;
+    font-size: 24px;
+    margin-top: 30px;
+}
+footer h3{
+    color: #EBC3BD;
+    font-size: 20px;
+    border-bottom: 2px solid #A7B29A;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+footer h4{
+    color: #C9A982; 
+    font-size: 16px;
+    margin: 10px 0 5px 0;
+}
+footer p{
+    color: #F7F3EA; 
+    font-size: 14px;
+    margin: 5px 0;
+}
+strong{
+    color: #182e1c;
+}
+
+/* ===== 3. CLASS SELECTORS ===== */
+/* start with a dot, like .tagline (Part 3) */
+.nav-item {
+    display: inline-block;
+    margin: 0 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.button{
+    display: inline-block;
+    background-color: pink;
+    color: #394B3D;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+#hero {
+    background-color: #F7F3EA ;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 20px;
+}
+
+#nav-bar li {
+  display: inline-block;
+}
+
+/* ===== 4. ID SELECTORS ===== */
+/* start with a hash, like #page-title (Part 4) */
+#nav-bar {
+    background-color:#A7B29A;
+    padding: 10px;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-weight: bold;
+     border-radius: 10px
+}
+.image-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.nav-link {
+  color: #eff7ea;
+  text-decoration: none;
+.nav-item a {
+  display: block;
+  padding: 14px 20px;
+}
+
+.nav-item a:hover {
+  background-color: #555;
+}.nav-item a {
+  display: block;
+  padding: 14px 20px;
+}
+
+.nav-item a:hover {
+  background-color: #555;
+}
+
